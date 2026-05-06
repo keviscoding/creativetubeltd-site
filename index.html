@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="index, follow" />
+<title>CreativeTube Ltd — Building tools that put AI to work</title>
+<meta name="description" content="CreativeTube Ltd is a software company building AI-powered consumer products. Makers of Muzo and Clippr." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E◐%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    color-scheme: dark;
+    --bg:       #0a0a0f;
+    --surface:  #13131c;
+    --border:   #2a2a3a;
+    --text:     #f5f5f7;
+    --dim:      #9494a3;
+    --dimmer:   #5f5f6e;
+    --accent:   #66e0b4;
+    --max:      980px;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, 'SF Pro Text', 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 22px 28px;
+  }
+  header .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .brand {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+  header .brand .dot { color: var(--accent); }
+  header nav a {
+    margin-left: 28px;
+    color: var(--dim);
+    font-size: 15px;
+  }
+  header nav a:hover { color: var(--text); text-decoration: none; }
+
+  main { max-width: var(--max); margin: 0 auto; padding: 80px 28px 60px; }
+
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    line-height: 1.05;
+    letter-spacing: -1.2px;
+    margin: 0 0 24px;
+    font-weight: 700;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero p {
+    font-size: 19px;
+    color: var(--dim);
+    max-width: 640px;
+    margin: 0 0 36px;
+  }
+  .hero .cta-row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.15s;
+  }
+  .btn.primary {
+    background: var(--accent);
+    color: #0a0a0f;
+  }
+  .btn.primary:hover { background: #4dcb9c; text-decoration: none; }
+  .btn.secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn.secondary:hover { border-color: var(--text); text-decoration: none; }
+
+  section { margin-top: 100px; }
+  section h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--dim);
+    margin: 0 0 28px;
+    font-weight: 600;
+  }
+  section p {
+    font-size: 17px;
+    color: var(--dim);
+    max-width: 720px;
+  }
+
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    margin-top: 32px;
+  }
+  .product {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 26px;
+  }
+  .product .name {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 6px;
+    letter-spacing: -0.3px;
+  }
+  .product .tag {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    margin-bottom: 14px;
+    display: inline-block;
+  }
+  .product p { margin: 12px 0 18px; font-size: 15px; color: var(--dim); }
+  .product .link { font-size: 14px; color: var(--accent); }
+
+  .contact-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+    display: grid;
+    gap: 8px;
+    max-width: 540px;
+  }
+  .contact-block .label {
+    font-size: 12px;
+    color: var(--dimmer);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 12px;
+  }
+  .contact-block .label:first-child { margin-top: 0; }
+  .contact-block .value { color: var(--text); font-size: 16px; }
+  .contact-block .value a { color: var(--accent); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    margin-top: 120px;
+    padding: 32px 28px;
+    color: var(--dimmer);
+    font-size: 13px;
+  }
+  footer .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  footer a { color: var(--dim); }
+
+  @media (max-width: 600px) {
+    main { padding: 56px 22px 40px; }
+    section { margin-top: 70px; }
+    header nav a { margin-left: 18px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">CreativeTube<span class="dot">.</span> Ltd</div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Building tools that put <span class="accent">AI to work</span> for you.</h1>
+    <p>CreativeTube Ltd is a UK-based software company shipping consumer mobile and web products that turn modern AI models into useful, everyday tools. We focus on the unglamorous parts — pipeline reliability, prompt engineering, content moderation, and unit economics — so the products feel effortless to the people who use them.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#products">See our products</a>
+      <a class="btn secondary" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>Our products</h2>
+    <div class="products">
+      <div class="product">
+        <span class="tag">Mobile</span>
+        <h3 class="name">Muzo</h3>
+        <p>An AI-powered texting assistant. Take a screenshot of any chat and Muzo generates five reply options in seconds — picking up tone, context, and conversation history.</p>
+        <a class="link" href="https://play.google.com/store/apps/details?id=app.muzo.mobile">Get on Google Play →</a>
+      </div>
+      <div class="product">
+        <span class="tag">Marketplace</span>
+        <h3 class="name">Clippr</h3>
+        <p>A creator-first platform connecting brands with short-form clippers. Performance-based payouts, automated brand-safety review, scaled distribution across TikTok / Reels / Shorts.</p>
+        <a class="link" href="https://cliprr.io">Visit cliprr.io →</a>
+      </div>
+      <div class="product">
+        <span class="tag">Coming soon</span>
+        <h3 class="name">More in the lab</h3>
+        <p>We are continuously prototyping new AI-driven products. If you are working in this space and want to collaborate, get in touch.</p>
+        <a class="link" href="#contact">Say hi →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="company">
+    <h2>About CreativeTube Ltd</h2>
+    <p>CreativeTube Ltd is a private limited company registered in England &amp; Wales. We are a small team focused on shipping. We do not raise capital from the public, do not collect investor leads through this site, and do not solicit job applications here — every recruiting decision goes through direct introductions.</p>
+    <p>If you are a press contact, reviewer, or working in compliance / app-store policy, please use the contact details below.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-block">
+      <div class="label">General enquiries</div>
+      <div class="value"><a href="mailto:[email protected]">[email protected]</a></div>
+
+      <div class="label">App support</div>
+      <div class="value"><a href="mailto:[email protected]">[email protected]</a></div>
+
+      <div class="label">Registered address</div>
+      <div class="value">22 West Park Drive<br>Blackpool, FY3 9DN<br>United Kingdom</div>
+
+      <div class="label">Company number</div>
+      <div class="value">Companies House: registered in England &amp; Wales</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 CreativeTube Ltd. All rights reserved.</div>
+    <div>
+      <a href="https://cliprr.io/muzo/privacy.html">Muzo Privacy</a>
+      &nbsp;·&nbsp;
+      <a href="https://cliprr.io/muzo/terms.html">Muzo Terms</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
