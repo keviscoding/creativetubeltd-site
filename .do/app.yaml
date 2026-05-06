@@ -1,0 +1,20 @@
+# DigitalOcean App Platform spec — CreativeTube Ltd corporate site.
+#
+# Plain HTML, zero build step. DO serves files from the repo root.
+# Custom domain `creativetubeltd.com` is added via the DO dashboard
+# after first deploy (Settings → Domains).
+name: creativetubeltd
+region: nyc
+static_sites:
+  - name: web
+    source_dir: /
+    output_dir: /
+    github:
+      repo: keviscoding/creativetubeltd-site
+      branch: main
+      deploy_on_push: true
+    index_document: index.html
+    # Single-page site, but we set a sensible 404 fallback so any
+    # mistyped path lands on the homepage rather than a generic
+    # DO error page.
+    catchall_document: index.html
